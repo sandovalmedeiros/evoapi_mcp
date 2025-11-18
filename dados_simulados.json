@@ -1,0 +1,14 @@
+[
+  {
+    "pergunta": "Qual biblioteca usar para embeddings?",
+    "resposta": "Você pode usar OpenAI Embeddings ou SentenceTransformers para gerar vetores de texto de alta qualidade."
+  },
+  {
+    "pergunta": "Como gerar vetores de texto?",
+    "resposta": "Utilize a API de embeddings da OpenAI para converter textos em vetores numéricos."
+  },
+  {
+    "pergunta": "O que são embeddings?",
+    "resposta": "São representações numéricas de textos que capturam seu significado semântico."
+  }
+]

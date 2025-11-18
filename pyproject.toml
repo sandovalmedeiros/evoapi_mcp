@@ -1,0 +1,16 @@
+[project]
+name = "evoapi-mcp"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "evolutionapi>=0.1.1",
+    "fastapi>=0.115.12",
+    "fastmcp>=2.2.2",
+    "mcp[cli]>=1.6.0",
+    "openai>=1.84.0",
+    "pgvector>=0.4.1",
+    "python-dotenv>=1.1.0",
+    "sqlalchemy>=2.0.41",
+]

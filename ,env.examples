@@ -1,0 +1,7 @@
+# .env.example
+
+# OpenAI API Key
+OPENAI_API_KEY=sk-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+
+# PostgreSQL com pgvector
+DATABASE_URL=postgresql+psycopg2://usuario:senha@localhost:5432/nome_do_banco

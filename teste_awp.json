@@ -1,0 +1,3 @@
+{
+  "resumo": "Pergunta: Qual biblioteca usar para embeddings?\nResposta: Você pode usar OpenAI Embeddings ou SentenceTransformers para gerar vetores de texto de alta qualidade."
+}

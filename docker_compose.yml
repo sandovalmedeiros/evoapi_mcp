@@ -1,0 +1,12 @@
+services:
+  postgres:
+    image: ankane/pgvector
+    container_name: postgres_pgvector
+    environment:
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+      POSTGRES_DB: agente_qa
+    ports:
+      - "5433:5432"
+    volumes:
+      - ./pgdata:/var/lib/postgresql/data     
